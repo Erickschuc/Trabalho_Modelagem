@@ -1,0 +1,56 @@
+body{
+    background-color: rgb(0, 98, 255);
+    color: white;
+    text-align: center;
+    font-size: 1.25rem;
+}
+
+.container-lote{
+    display: flex;
+    flex-direction: row;
+    justify-content: center;
+}
+
+.container-tabela{
+    border: 1px solid white;
+    border-collapse: collapse;
+    width: 80%;
+}
+
+.container-tabela th{
+    border: 1px solid white;
+    font-size: 1.5rem;
+    font-weight: bold;
+}
+.container-tabela td{
+    border: 1px solid white;
+}
+
+nav{
+    margin-top: 16px;
+    text-align: center;
+}
+
+a{
+    text-decoration: none;
+    color: white;
+    margin-right: 32px;
+}
+
+a:hover{
+    background-color: rgb(203, 203, 203);
+    padding: 8px 4px;
+    border-radius: 8px;
+}
+
+button, input{
+    background-color: black;
+    padding: 8px;
+    color: white;
+    border-radius: 8px;
+    font-weight: bold;
+}
+
+input::placeholder{
+    text-align: center;
+}

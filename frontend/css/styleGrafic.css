@@ -1,0 +1,15 @@
+.graficoArea{    
+    display: flex;
+    flex-direction: row;
+    justify-content: center;
+    align-items: center;
+}
+
+.graficoPosicao{
+    width: 800px;
+    height: 400px;
+    padding: 48px;
+    border: solid 2px gray;
+    border-radius: 16px;
+    
+}
